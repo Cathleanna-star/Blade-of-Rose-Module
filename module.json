@@ -1,0 +1,182 @@
+{
+  "id": "blade-of-rose-module",
+  "title": "Blade of Rose Module",
+  "description": "<p>A module that contains all the homebrew feats and rules necessary to play Blade of Rose.</p>",
+  "authors": [
+    {
+      "name": "Cathleanna",
+      "flags": {}
+    }
+  ],
+  "version": "1.0.0",
+  "manifest":"https://github.com/Cathleanna-star/Blade-of-Rose-Module/releases/latest/download/blade-of-rose-module.json",
+  "download":"https://github.com/Cathleanna-star/Blade-of-Rose-Module/releases/download/1.0.0/blade-of-rose-module.zip",
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14"
+  },
+  "esmodules":[
+	"scripts/language-rarities.js"
+	],
+  "packs": [
+    {
+      "name": "blade-of-rose",
+      "label": "Blade of Rose",
+      "path": "packs/blade-of-rose",
+      "type": "Item",
+      "system": "pf2e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "blade-of-rose-journals",
+      "label": "Blade of Rose Journals",
+      "path": "packs/blade-of-rose-journals",
+      "type": "JournalEntry",
+      "system": "pf2e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "blade-of-rose-creatures",
+      "label": "Blade of Rose Creatures",
+      "path": "packs/blade-of-rose-creatures",
+      "type": "Actor",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "system": "pf2e",
+      "flags": {}
+    }
+  ],
+  "flags": {
+    "canUpload": true,
+    "blade-of-rose-module": {
+      "pf2e-homebrew": {
+        "creatureTraits": {
+          "diver": "Diver",
+          "jorogumo": "Jorogumo",
+          "naga": "Naga",
+          "ifrit": "Ifrit"
+        },
+        "featTraits": {
+          "diver": "Diver",
+          "jorogumo": "Jorogumo",
+          "naga": "Naga",
+          "ifrit": "Ifrit",
+          "vetalarana": "Vetalarana"
+        },
+        "spellTraits": {
+          "diver": "Diver",
+          "jorogumo": "Jorogumo",
+          "naga": "Naga",
+          "ifrit": "Ifrit",
+          "vetalarana": "Vetalarana"
+        },
+        "weaponTraits": {
+          "diver": "Diver",
+          "jorogumo": "Jorogumo",
+          "naga": "Naga",
+          "ifrit": "Ifrit",
+          "vetalarana": "Vetalarana"
+        },
+        "equipmentTraits": {
+          "diver": "Diver",
+          "jorogumo": "Jorogumo",
+          "naga": "Naga",
+          "ifrit": "Ifrit",
+          "vetalarana": "Vetalarana"
+        },
+        "shieldTraits": {
+          "diver": "Diver",
+          "jorogumo": "Jorogumo",
+          "naga": "Naga",
+          "ifrit": "Ifrit",
+          "vetalarana": "Vetalarana"
+        },
+        "damageTypes": {
+          "bor-air": {
+            "label": "Air",
+            "category": "energy",
+            "icon": "fa-wind"
+          },
+          "bor-water": {
+            "label": "Water",
+            "category": "energy",
+            "icon": "fa-droplet"
+          },
+          "bor-earth": {
+            "label": "Earth",
+            "category": "energy",
+            "icon": "fa-gem"
+          },
+          "bor-ice": {
+            "label": "Ice",
+            "category": "energy",
+            "icon": "fa-snowflake"
+          },
+          "bor-light": {
+            "label": "Light",
+            "category": "energy",
+            "icon": "fa-sun"
+          },
+          "bor-shadow": {
+            "label": "Shadow",
+            "category": "energy",
+            "icon": "fa-moon"
+          },
+          "bor-wood": {
+            "label": "Wood",
+            "category": "energy",
+            "icon": "fa-leaf"
+          },
+          "bor-metal": {
+            "label": "Metal",
+            "category": "energy",
+            "icon": "fa-gears"
+          }
+        },
+        "languages": {
+          "tathulah": "Tathulah",
+          "kitas": "Kitas",
+          "kitasichi": "Kitasichi",
+          "kitasni": "Kitasni",
+          "kitasan": "Kitasan",
+          "kitashi": "Kitashi",
+          "kitasgo": "Kitasgo",
+          "kitasoku": "Kitasoku",
+          "kitashichi": "Kitashichi",
+          "kitashachi": "Kitashachi",
+          "kitasu": "Kitasu",
+          "kitasju": "Kitasju"
+        },
+        "baseWeapons": {
+          "imperian-sidearm": "Imperian Sidearm"
+        }
+      }
+    }
+  },
+  "relationships": {
+    "systems": [
+      {
+        "id": "pf2e",
+        "type": "system",
+        "compatibility": {}
+      }
+    ],
+    "requires": [
+      {
+        "id": "sf2e-anachronism",
+        "type": "module",
+        "compatibility": {}
+      }
+    ]
+  }
+}
